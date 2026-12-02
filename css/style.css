@@ -1301,3 +1301,27 @@ p.agile-br {
 	transform: translateY(-2px);
 }
 /*-- //social links --*/
+/*-- why I made these apps --*/
+.project-why {
+    width: 85%;
+    margin: 0 auto 2.5em;
+}
+.project-why .project-section {
+    width: 100%;
+}
+.project-why p {
+    color: #ccc;
+    font-size: 1em;
+    line-height: 1.8em;
+    margin: 0 0 1em;
+}
+@media(max-width:991px){
+.project-why {
+    width: 90%;
+}
+}
+@media(max-width:640px){
+.project-why {
+    width: 95%;
+}
+}
