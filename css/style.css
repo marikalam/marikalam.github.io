@@ -1304,7 +1304,9 @@ p.agile-br {
 /*-- why I made these apps --*/
 .project-why {
     width: 85%;
-    margin: 0 auto 2.5em;
+    margin: 0 auto 2em;
+    padding-left: 1em;
+    border-left: 3px solid #1dadd3;
 }
 .project-why .project-section {
     width: 100%;

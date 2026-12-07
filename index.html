@@ -273,8 +273,8 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 				</div>
 				<div class="modal-body modal-spa">
 					<div class="experience projects">
+						<h2 class="project-section">Learning games for kids</h2>
 						<div class="project-why">
-							<h2 class="project-section">Why I made these apps</h2>
 							<p>
 								I studied computer science at Boston University and have been a software engineer for 13 years,
 								working in big tech in the San Francisco Bay Area. I'm also a parent of 3 young kids.
@@ -289,7 +289,79 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 								grow up, and to help other kids too.
 							</p>
 						</div>
-						<h2 class="project-section">Apps</h2>
+						<div class="experience-grids project-grids">
+							<div class="experience-left">
+								<span class="project-icon project-icon-img"><img src="images/apps/mathpop.png" alt=""></span>
+								<h3>MathPop</h3>
+								<h5>Math game for kids</h5>
+							</div>
+							<div class="experience-right">
+								<h4><a href="https://marikalam.github.io/apps/mathpop/">Multiplication, addition, subtraction</a></h4>
+								<p>
+									MathPop is a sibling to PitchPop that uses arithmetic instead of chords. Kids pick multiplication,
+									addition, subtraction, or a random mix, then solve five-problem rounds with big colored cards,
+									chimes, and confetti. They can tap an answer or write it by hand: a small neural network I trained
+									on MNIST, with augmentation to handle messy kid handwriting, reads the digits right in the browser.
+									The wrong answer choices come from common slip-ups, like being off by one factor or adding instead
+									of multiplying, so getting it right means knowing the answer. Problems are read aloud with Piper
+									TTS, and progress is saved on the device and broken down by operation.
+								</p>
+								<div class="project-stack">
+									<span>Tech stack</span>
+									<ul>
+										<li>JavaScript</li>
+										<li>React</li>
+										<li>Vite</li>
+										<li>Neural network (MNIST)</li>
+										<li>Canvas API</li>
+										<li>Piper TTS</li>
+										<li>PWA</li>
+										<li>GitHub Pages</li>
+									</ul>
+								</div>
+								<div class="project-links">
+									<a class="primary" href="https://marikalam.github.io/apps/mathpop/">Open app</a>
+									<a href="https://github.com/marikalam/mathpop">Source on GitHub</a>
+								</div>
+							</div>
+						</div>
+						<div class="experience-grids project-grids">
+							<div class="experience-left">
+								<span class="project-icon project-icon-img"><img src="images/apps/pitchpop.png" alt=""></span>
+								<h3>PitchPop</h3>
+								<h5>Music game for kids</h5>
+							</div>
+							<div class="experience-right">
+								<h4><a href="https://marikalam.github.io/apps/pitchpop/">Learn perfect pitch by colored chords</a></h4>
+								<p>
+									PitchPop started as a game we play at home: I play a chord on the piano, and my kids grab the
+									matching color flag and shout it out. The app turns that into a quiz. Tap the rainbow to hear one of
+									nine chords, pick its color from four choices, and get confetti and spoken feedback when you're
+									right. The piano sound is synthesized from harmonics with the Web Audio API, so the app ships no
+									audio samples. The voice is Piper, a neural text-to-speech model that runs in the browser through
+									ONNX Runtime. There's also a free-play mode, plus a progress page for each child that tracks
+									accuracy and which colors have come up. It installs to a phone's home screen as a PWA.
+								</p>
+								<div class="project-stack">
+									<span>Tech stack</span>
+									<ul>
+										<li>JavaScript</li>
+										<li>React</li>
+										<li>Vite</li>
+										<li>Web Audio API</li>
+										<li>Piper TTS</li>
+										<li>ONNX Runtime Web</li>
+										<li>PWA</li>
+										<li>GitHub Pages</li>
+									</ul>
+								</div>
+								<div class="project-links">
+									<a class="primary" href="https://marikalam.github.io/apps/pitchpop/">Open app</a>
+									<a href="https://github.com/marikalam/pitchpop">Source on GitHub</a>
+								</div>
+							</div>
+						</div>
+						<h2 class="project-section">Other apps</h2>
 						<div class="experience-grids project-grids">
 							<div class="experience-left">
 								<span class="project-icon project-icon-img"><img src="images/apps/homediary.png" alt=""></span>
@@ -362,78 +434,6 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 								<div class="project-links">
 									<a class="primary" href="https://marikalam.github.io/apps/kachun-quizer/">Open app</a>
 									<a href="https://github.com/marikalam/kachun-quizer">Source on GitHub</a>
-								</div>
-							</div>
-						</div>
-						<div class="experience-grids project-grids">
-							<div class="experience-left">
-								<span class="project-icon project-icon-img"><img src="images/apps/mathpop.png" alt=""></span>
-								<h3>MathPop</h3>
-								<h5>Math game for kids</h5>
-							</div>
-							<div class="experience-right">
-								<h4><a href="https://marikalam.github.io/apps/mathpop/">Multiplication, addition, subtraction</a></h4>
-								<p>
-									MathPop is a sibling to PitchPop that uses arithmetic instead of chords. Kids pick multiplication,
-									addition, subtraction, or a random mix, then solve five-problem rounds with big colored cards,
-									chimes, and confetti. They can tap an answer or write it by hand: a small neural network I trained
-									on MNIST, with augmentation to handle messy kid handwriting, reads the digits right in the browser.
-									The wrong answer choices come from common slip-ups, like being off by one factor or adding instead
-									of multiplying, so getting it right means knowing the answer. Problems are read aloud with Piper
-									TTS, and progress is saved on the device and broken down by operation.
-								</p>
-								<div class="project-stack">
-									<span>Tech stack</span>
-									<ul>
-										<li>JavaScript</li>
-										<li>React</li>
-										<li>Vite</li>
-										<li>Neural network (MNIST)</li>
-										<li>Canvas API</li>
-										<li>Piper TTS</li>
-										<li>PWA</li>
-										<li>GitHub Pages</li>
-									</ul>
-								</div>
-								<div class="project-links">
-									<a class="primary" href="https://marikalam.github.io/apps/mathpop/">Open app</a>
-									<a href="https://github.com/marikalam/mathpop">Source on GitHub</a>
-								</div>
-							</div>
-						</div>
-						<div class="experience-grids project-grids">
-							<div class="experience-left">
-								<span class="project-icon project-icon-img"><img src="images/apps/pitchpop.png" alt=""></span>
-								<h3>PitchPop</h3>
-								<h5>Music game for kids</h5>
-							</div>
-							<div class="experience-right">
-								<h4><a href="https://marikalam.github.io/apps/pitchpop/">Learn perfect pitch by colored chords</a></h4>
-								<p>
-									PitchPop started as a game we play at home: I play a chord on the piano, and my kids grab the
-									matching color flag and shout it out. The app turns that into a quiz. Tap the rainbow to hear one of
-									nine chords, pick its color from four choices, and get confetti and spoken feedback when you're
-									right. The piano sound is synthesized from harmonics with the Web Audio API, so the app ships no
-									audio samples. The voice is Piper, a neural text-to-speech model that runs in the browser through
-									ONNX Runtime. There's also a free-play mode, plus a progress page for each child that tracks
-									accuracy and which colors have come up. It installs to a phone's home screen as a PWA.
-								</p>
-								<div class="project-stack">
-									<span>Tech stack</span>
-									<ul>
-										<li>JavaScript</li>
-										<li>React</li>
-										<li>Vite</li>
-										<li>Web Audio API</li>
-										<li>Piper TTS</li>
-										<li>ONNX Runtime Web</li>
-										<li>PWA</li>
-										<li>GitHub Pages</li>
-									</ul>
-								</div>
-								<div class="project-links">
-									<a class="primary" href="https://marikalam.github.io/apps/pitchpop/">Open app</a>
-									<a href="https://github.com/marikalam/pitchpop">Source on GitHub</a>
 								</div>
 							</div>
 						</div>
